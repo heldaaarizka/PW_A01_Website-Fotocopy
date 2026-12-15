@@ -5,7 +5,9 @@ Program Studi **D4 Manajemen Informatika** — Fakultas Vokasi, Universitas Nege
 
 ## Anggota Kelompok A01 (Kelas 2025A)
 
-1. **Hilda Rizka Amrillah** (25091397006) — Arsitektur OOP, Database, Autentikasi, Modul Pengambilan, Estimasi Waktu, Dashboard, & Riwayat
+1. **Hilda Rizka Amrillah** (25091397006) Arsitektur OOP, Database, Autentikasi, Modul Pengambilan, Estimasi Waktu, Dashboard, & Riwayat
+2. **Muhammad Wira Pratama**  (25091397005) filter dan simulasi antrean, form pembayaran tunai
+3. **Mochammad Zacky Firmansyah**  (25091397020) kalkulator biaya cetak, form pemesanan cetak
 
 ## Teknologi yang Digunakan
 
