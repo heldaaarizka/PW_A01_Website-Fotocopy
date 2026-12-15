@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustrasi mesin fotokopi">
+<rect width="400" height="260" rx="18" fill="#eaf1ff"/>
+<rect x="70" y="110" width="260" height="95" rx="12" fill="#2f5bea"/>
+<rect x="90" y="85" width="220" height="32" rx="6" fill="#1b3aa8"/>
+<rect x="105" y="30" width="110" height="70" rx="4" fill="#fff" stroke="#9db4f5" stroke-width="3" transform="rotate(-6 160 65)"/>
+<g stroke="#9db4f5" stroke-width="4"><line x1="122" y1="50" x2="198" y2="44"/><line x1="124" y1="64" x2="190" y2="58"/><line x1="126" y1="78" x2="180" y2="72"/></g>
+<rect x="110" y="195" width="180" height="40" rx="4" fill="#fff" stroke="#9db4f5" stroke-width="3"/>
+<circle cx="295" cy="145" r="9" fill="#ffd166"/><rect x="110" y="140" width="90" height="12" rx="6" fill="#8fa9f5"/>
+<text x="200" y="256" font-family="Arial" font-size="14" font-weight="bold" fill="#1b3aa8" text-anchor="middle">CopyKuy</text>
+</svg>
