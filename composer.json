@@ -1,0 +1,7 @@
+{
+  "name": "heldaaarizka/copykuy",
+  "description": "CopyKuy - Sistem Website Fotocopy (modul pengambilan hasil cetak). UAS Pemrograman Web, PHP native tanpa framework.",
+  "type": "project",
+  "require": { "php": ">=8.0", "ext-pdo": "*" },
+  "autoload": { "psr-4": { "CopyKuy\\": "src/" } }
+}
